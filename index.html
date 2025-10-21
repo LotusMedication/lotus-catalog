@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کاتالوگ LOTUS - Harmony in Beauty</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* استایل‌های اصلی */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #000;
+            color: #d4af37;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* استایل صفحات */
+        .page {
+            min-height: 100vh;
+            padding: 60px 40px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            overflow: hidden;
+        }
+        
+        .page::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at center, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            z-index: 0;
+        }
+        
+        .page-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        /* استایل هدر و تایتل */
+        .brand-title {
+            font-size: 3.5rem;
+            text-align: center;
+            margin-bottom: 20px;
+            color: #d4af37;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+        
+        .brand-subtitle {
+            font-size: 1.8rem;
+            text-align: center;
+            margin-bottom: 40px;
+            color: #f5f5f5;
+            font-weight: 300;
+        }
+        
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            color: #d4af37;
+            text-align: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+            padding-bottom: 15px;
+        }
+        
+        /* استایل متن‌ها */
+        .text-content {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            text-align: center;
+            color: #f5f5f5;
+            line-height: 1.8;
+        }
+        
+        .brand-list {
+            list-style: none;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .brand-list li {
+            margin: 15px 0;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .brand-list li i {
+            margin-left: 10px;
+            color: #d4af37;
+        }
+        
+        .contact-info {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 1.2rem;
+        }
+        
+        .contact-info div {
+            margin: 10px 0;
+        }
+        
+        /* استایل جداول */
+        .product-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            font-size: 1.1rem;
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.1);
+        }
+        
+        .product-table th {
+            background-color: rgba(212, 175, 55, 0.2);
+            color: #d4af37;
+            padding: 15px;
+            text-align: right;
+            font-weight: 600;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        
+        .product-table td {
+            padding: 15px;
+            text-align: right;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            color: #f5f5f5;
+        }
+        
+        .product-table tr:nth-child(even) {
+            background-color: rgba(212, 175, 55, 0.05);
+        }
+        
+        .product-name {
+            font-weight: 600;
+            color: #d4af37;
+        }
+        
+        .product-price {
+            font-weight: 600;
+            color: #f5f5f5;
+        }
+        
+        /* استایل دکمه‌ها و المان‌های خاص */
+        .lotus-icon {
+            text-align: center;
+            font-size: 2rem;
+            margin: 20px 0;
+            color: #d4af37;
+        }
+        
+        .gold-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+            margin: 30px 0;
+        }
+        
+        /* استایل‌های واکنش‌گرا */
+        @media (max-width: 768px) {
+            .page {
+                padding: 40px 20px;
+            }
+            
+            .brand-title {
+                font-size: 2.5rem;
+            }
+            
+            .brand-subtitle {
+                font-size: 1.4rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .product-table {
+                font-size: 0.9rem;
+            }
+            
+            .product-table th, 
+            .product-table td {
+                padding: 10px;
+            }
+        }
+        
+        /* انیمیشن‌های ظریف */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .page-content {
+            animation: fadeIn 1s ease-out;
+        }
+        
+        /* استایل‌های ویژه برای صفحات مختلف */
+        #cover-page {
+            background: linear-gradient(135deg, #000000 0%, #0a0a0a 100%);
+        }
+        
+        #otesaly-page {
+            background: linear-gradient(135deg, #000000 0%, #111111 100%);
+        }
+        
+        #starderm-page {
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+        }
+        
+        #proface-page {
+            background: linear-gradient(135deg, #000000 0%, #0f0f0f 100%);
+        }
+        
+        #contact-page {
+            background: linear-gradient(135deg, #000000 0%, #151515 100%);
+        }
+    </style>
+</head>
+<body>
+    <!-- صفحه کاور -->
+    <section id="cover-page" class="page">
+        <div class="page-content">
+            <div class="lotus-icon">
+                <i class="fas fa-spa"></i>
+            </div>
+            <h1 class="brand-title">LOTUS Aesthetic Distribution</h1>
+            <h2 class="brand-subtitle">Harmony in Beauty</h2>
+            
+            <p class="text-content">
+                توزیع‌کننده رسمی برندهای زیبایی پزشکی:
+            </p>
+            
+            <ul class="brand-list">
+                <li><i class="fas fa-star"></i> OTESALY – Mesotherapy Line</li>
+                <li><i class="fas fa-gem"></i> STARDERM – Dermal Fillers</li>
+                <li><i class="fas fa-leaf"></i> PROFACE – Volume & Skin Boosters</li>
+            </ul>
+            
+            <p class="text-content">
+                زیبایی در سادگی و تعادل، الهام‌گرفته از گل لوتوس
+            </p>
+            
+            <div class="contact-info">
+                <div><i class="fab fa-whatsapp"></i> WhatsApp: [ 09390938804 ]</div>
+                <div><i class="fab fa-instagram"></i> Instagram: [ @Lotus.Medication ]</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- صفحه OTESALY -->
+    <section id="otesaly-page" class="page">
+        <div class="page-content">
+            <h2 class="section-title">Cellular Renewal & Skin Perfection</h2>
+            
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>محصول</th>
+                        <th>توضیح کوتاه</th>
+                        <th>قیمت (تومان)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="product-name">Skin Rejuvenating 8%</td>
+                        <td>بازسازی عمیق پوست و تحریک کلاژن</td>
+                        <td class="product-price">1,230,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">Skin Whitening</td>
+                        <td>روشن‌کننده و ضد لک قوی</td>
+                        <td class="product-price">1,230,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">Anti Hair Loss</td>
+                        <td>تقویت فولیکول و ضد ریزش مو</td>
+                        <td class="product-price">1,230,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">PDRN</td>
+                        <td>ترمیم سلولی با DNA سالمون</td>
+                        <td class="product-price">950,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">Collagen Lift Type 3</td>
+                        <td>لیفت و سفت‌کنندگی پوست</td>
+                        <td class="product-price">1,450,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">Skin Booster</td>
+                        <td>آبرسان و درخشان‌کننده</td>
+                        <td class="product-price">1,450,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">Rpdrn</td>
+                        <td>ترکیب ترمیم و آبرسانی عمقی</td>
+                        <td class="product-price">1,500,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">Hpdrn</td>
+                        <td>ترمیم‌کننده قوی و ضد التهاب</td>
+                        <td class="product-price">1,350,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">Wpdrn</td>
+                        <td>روشن‌کننده و ترمیم‌کننده همزمان</td>
+                        <td class="product-price">1,350,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+    
+    <!-- صفحه STARDERM -->
+    <section id="starderm-page" class="page">
+        <div class="page-content">
+            <h2 class="section-title">Luxury Korean Fillers – Natural Volume, Long-lasting Results</h2>
+            
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>محصول</th>
+                        <th>توضیح کوتاه</th>
+                        <th>قیمت (تومان)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="product-name">Mega Starderm</td>
+                        <td>حجم‌دهنده قوی برای فک و گونه</td>
+                        <td class="product-price">2,380,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">Pico Starderm</td>
+                        <td>نرم و ظریف برای خطوط سطحی</td>
+                        <td class="product-price">2,380,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">Tera Starderm</td>
+                        <td>فیلر متوسط با ماندگاری بالا</td>
+                        <td class="product-price">2,280,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+    
+    <!-- صفحه PROFACE -->
+    <section id="proface-page" class="page">
+        <div class="page-content">
+            <h2 class="section-title">Volume, Glow, and Hydration in Every Drop</h2>
+            
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>محصول</th>
+                        <th>توضیح کوتاه</th>
+                        <th>قیمت (تومان)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="product-name">Volume 10cc</td>
+                        <td>حجم‌دهنده طبیعی و یکنواخت</td>
+                        <td class="product-price">4,750,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">Volume Plus 10cc</td>
+                        <td>افزایش حجم ویژه برای کانتور</td>
+                        <td class="product-price">4,750,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">Implant 10cc</td>
+                        <td>مناسب فک، چانه و فرم بدن</td>
+                        <td class="product-price">4,750,000</td>
+                    </tr>
+                    <tr>
+                        <td class="product-name">Skin Booster 5cc</td>
+                        <td>آبرسان و درخشان‌کننده قوی</td>
+                        <td class="product-price">4,600,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+    
+    <!-- صفحه تماس -->
+    <section id="contact-page" class="page">
+        <div class="page-content">
+            <div class="lotus-icon">
+                <i class="fas fa-spa"></i>
+            </div>
+            <h2 class="section-title">LOTUS – Harmony in Beauty</h2>
+            
+            <p class="text-content">
+                در هر محصول، لطافت و تعادل گل لوتوس را لمس کنید
+                <span class="lotus-icon" style="display: inline; font-size: 1.5rem;">
+                    <i class="fas fa-spa"></i>
+                </span>
+            </p>
+            
+            <div class="gold-divider"></div>
+            
+            <div class="contact-info">
+                <div><i class="fab fa-whatsapp"></i> WhatsApp: [09390938804]</div>
+                <div><i class="fab fa-instagram"></i> Instagram: [@Lotus.Medication]</div>
+                <div><i class="fas fa-store"></i> نماینده رسمی برندهای: OTESALY – STARDERM – PROFACE</div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // اسکرول نرم بین صفحات
+        document.addEventListener('DOMContentLoaded', function() {
+            const pages = document.querySelectorAll('.page');
+            
+            // افزودن افکت اسکرول
+            window.addEventListener('scroll', function() {
+                const scrollPosition = window.scrollY + window.innerHeight / 2;
+                
+                pages.forEach(page => {
+                    const pageTop = page.offsetTop;
+                    const pageHeight = page.offsetHeight;
+                    
+                    if (scrollPosition >= pageTop && scrollPosition < pageTop + pageHeight) {
+                        page.style.opacity = '1';
+                        page.style.transform = 'translateY(0)';
+                    }
+                });
+            });
+            
+            // راه‌اندازی اولیه
+            pages.forEach((page, index) => {
+                page.style.opacity = '0';
+                page.style.transform = 'translateY(20px)';
+                page.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                
+                // تأخیر برای انیمیشن
+                setTimeout(() => {
+                    page.style.opacity = '1';
+                    page.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+        });
+    </script>
+</body>
+</html>
